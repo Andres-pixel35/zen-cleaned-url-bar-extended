@@ -72,14 +72,14 @@
     },
     {
         "property": "mod.cleanedurlbarext.panel.width",
-        "label": "Panel · Width when floating (% of the window or px, e.g. 60%; not in Little Zen's URL-bar-only window)",
+        "label": "Panel · Width when floating (% of the window or px, e.g. 60%; not in Little Zen's URL-bar-only window or over a split-view toolbar)",
         "type": "string",
         "placeholder": "Zen default",
         "defaultValue": ""
     },
     {
         "property": "mod.cleanedurlbarext.panel.top",
-        "label": "Panel · Distance from the top when floating (% or px, e.g. 20%; not in Little Zen's URL-bar-only window)",
+        "label": "Panel · Distance from the top when floating (% or px, e.g. 20%; not in Little Zen's URL-bar-only window or over a split-view toolbar)",
         "type": "string",
         "placeholder": "Zen default",
         "defaultValue": ""
