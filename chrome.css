@@ -373,6 +373,15 @@
     }
   }
 
+  /* Zen 1.27b+ shows "Search <site>" and the key to press at the end of the open
+     URL bar when what you type names a site it can search (site search). Only
+     the hint goes: Tab still starts the search. */
+  @media -moz-pref("mod.cleanedurlbarext.icons.hidesitesearchhint") {
+    #zen-site-search-hint {
+      display: none !important;
+    }
+  }
+
   /* ===== Search-engine buttons row (shown when Zen's "hide one-offs" is off) ===== */
 
   @media -moz-pref("mod.cleanedurlbarext.oneoffs.style") {

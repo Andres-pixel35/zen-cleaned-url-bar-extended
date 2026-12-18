@@ -111,6 +111,7 @@ All on or off.
 | Hide the translations button | off |
 | Hide the split view button | off |
 | Hide the copy URL button | off |
+| Hide the site search hint ("Search YouTube" and the key to press, shown when what you type names a site Zen can search; Zen 1.27b and newer). Tab still starts the search | off |
 
 Some of these buttons do not exist in older Zen versions, so hiding them does nothing there. See
 [Requirements](requirements.md#zen-browser).

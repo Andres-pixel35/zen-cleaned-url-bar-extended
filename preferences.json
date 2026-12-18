@@ -336,6 +336,12 @@
         "defaultValue": false
     },
     {
+        "property": "mod.cleanedurlbarext.icons.hidesitesearchhint",
+        "label": "Icons · Hide the site search hint (\"Search YouTube\" + key, Zen 1.27b+; Tab still works)",
+        "type": "checkbox",
+        "defaultValue": false
+    },
+    {
         "property": "mod.cleanedurlbarext.oneoffs.style",
         "label": "Search buttons row · Rounded, borderless style",
         "type": "checkbox",
