@@ -47,6 +47,7 @@ bar they change:
 | Background transparency | A percentage: `0%` solid, `100%` invisible. Used with the accent and custom colours | `90%` |
 | Custom colour, dark theme | A CSS colour, e.g. `#1a1a1a`. Used when Background is Custom and Zen's theme is dark | `hsl(0 0 10)` |
 | Custom colour, light theme | A CSS colour, e.g. `#e6e6e6`. Used when Background is Custom and Zen's theme is light | `hsl(0 0 90)` |
+| Accent colour follows the searched site's colour | On or off. Zen 1.27b and newer: during a site search (type a site such as `yt` and press Tab), Zen colours its search label with the site's colour. On = the Zen accent colour of this Background and of the selected result's Background takes that colour too; off = they keep your theme's accent | off |
 | Background blur | A size, e.g. `25px`. `0px` = no blur. Empty = Zen's own: a strong blur while Zen's frosted-glass background (`zen.theme.acrylic-urlbar`, on by default from Zen 1.24.2b) is on, none while it is off. While a blur is set, the opaque box Zen 1.26b puts under the open bar on see-through windows is hidden, so the panel stays see-through | `25px` |
 | Corner radius | A size, e.g. `15px`. `0px` = square corners | `15px` |
 | Border | A CSS border, e.g. `2px solid #808080`. `none` = no border | `3px solid hsl(0 0 50 / 10%)` |
