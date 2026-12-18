@@ -8,7 +8,9 @@
 question works on **Zen 1.24.3b or newer**, except the top sites question
 (`browser.urlbar.suggest.topsites`), which needs **Zen 1.25.1b or newer**, and the two Little Zen
 look settings (hiding its close button and its container label), which need **Zen 1.25b or newer**,
-the first version with Little Zen.
+the first version with Little Zen, and the two site search settings (the accent colour following the
+searched site's colour, and hiding the site search hint), which need **Zen 1.27b or newer**, the
+first version with site search.
 
 On older versions some of Zen's buttons and preferences do not exist yet, or Zen locks them, so the
 settings for them do nothing; everything else works:
@@ -16,14 +18,15 @@ settings for them do nothing; everything else works:
 | Zen version | Look settings | Behaviour preferences with no effect (they do not exist yet, or Zen locks them) |
 |---|---|---|
 | 1.15.5b and older | **Not supported**: before Firefox 143 the URL bar's background element has another name | - |
-| 1.16b | All except hiding the site data, split view and copy URL buttons, and the two Little Zen settings (Zen does not have them yet) | `zen.urlbar.open-on-startup`, `zen.urlbar.show-pip-button`, `zen.urlbar.show-contextual-id`, `zen.urlbar.single-toolbar-show-copy-url`, `browser.urlbar.closeOnWindowBlur`, `browser.urlbar.trimWww`, `browser.urlbar.share-button.enabled`, `browser.urlbar.shortcuts.workspaces`, `zen.theme.acrylic-urlbar`, `zen.urlbar.show-pinned`, `zen.urlbar.show-sponsored`, `zen.urlbar.single-toolbar-show-zoom-button`, `browser.urlbar.unifiedSearchButton.historyInSearchMode`, `browser.urlbar.suggest.topsites` |
-| 1.17b | All except hiding the split view button and the two Little Zen settings | The same as 1.16b, except `zen.urlbar.show-contextual-id`, which works |
-| 1.18b, 1.19.9b, 1.21b | All except the two Little Zen settings (Zen does not have Little Zen yet) | `browser.urlbar.suggest.topsites`, `zen.urlbar.single-toolbar-show-zoom-button`, `browser.urlbar.unifiedSearchButton.historyInSearchMode` (added in 1.21.15b); in 1.19.9b also `browser.urlbar.trimWww`, `browser.urlbar.share-button.enabled`, `browser.urlbar.shortcuts.workspaces`, `zen.theme.acrylic-urlbar`, `zen.urlbar.show-pinned`, `zen.urlbar.show-sponsored` |
-| 1.22b, 1.23b | All except the two Little Zen settings (Zen does not have Little Zen yet) | `browser.urlbar.suggest.topsites`, `zen.theme.acrylic-urlbar` (added in 1.23.1b), `zen.urlbar.show-pinned` and `zen.urlbar.show-sponsored` (added in 1.23.3b), `zen.urlbar.single-toolbar-show-zoom-button` (added in 1.24.3b) |
-| 1.23.3b, 1.23.4b, 1.24b, 1.24.1b, 1.24.2b | All except the two Little Zen settings (Zen does not have Little Zen yet) | `browser.urlbar.suggest.topsites`, `zen.urlbar.single-toolbar-show-zoom-button` |
-| 1.24.3b | All except the two Little Zen settings | `browser.urlbar.suggest.topsites` (Zen locks it on until 1.25.1b) |
-| 1.25b | All | `browser.urlbar.suggest.topsites` (Zen locks it on until 1.25.1b) |
-| 1.25.1b, 1.26b | All | None |
+| 1.16b | All except hiding the site data, split view and copy URL buttons, the two Little Zen settings and the two site search settings (Zen does not have them yet) | `zen.urlbar.open-on-startup`, `zen.urlbar.show-pip-button`, `zen.urlbar.show-contextual-id`, `zen.urlbar.single-toolbar-show-copy-url`, `browser.urlbar.closeOnWindowBlur`, `browser.urlbar.trimWww`, `browser.urlbar.share-button.enabled`, `browser.urlbar.shortcuts.workspaces`, `zen.theme.acrylic-urlbar`, `zen.urlbar.show-pinned`, `zen.urlbar.show-sponsored`, `zen.urlbar.single-toolbar-show-zoom-button`, `browser.urlbar.unifiedSearchButton.historyInSearchMode`, `browser.urlbar.suggest.topsites` |
+| 1.17b | All except hiding the split view button, the two Little Zen settings and the two site search settings | The same as 1.16b, except `zen.urlbar.show-contextual-id`, which works |
+| 1.18b, 1.19.9b, 1.21b | All except the two Little Zen settings and the two site search settings (Zen does not have Little Zen or site search yet) | `browser.urlbar.suggest.topsites`, `zen.urlbar.single-toolbar-show-zoom-button`, `browser.urlbar.unifiedSearchButton.historyInSearchMode` (added in 1.21.15b); in 1.19.9b also `browser.urlbar.trimWww`, `browser.urlbar.share-button.enabled`, `browser.urlbar.shortcuts.workspaces`, `zen.theme.acrylic-urlbar`, `zen.urlbar.show-pinned`, `zen.urlbar.show-sponsored` |
+| 1.22b, 1.23b | All except the two Little Zen settings and the two site search settings (Zen does not have Little Zen or site search yet) | `browser.urlbar.suggest.topsites`, `zen.theme.acrylic-urlbar` (added in 1.23.1b), `zen.urlbar.show-pinned` and `zen.urlbar.show-sponsored` (added in 1.23.3b), `zen.urlbar.single-toolbar-show-zoom-button` (added in 1.24.3b) |
+| 1.23.3b, 1.23.4b, 1.24b, 1.24.1b, 1.24.2b | All except the two Little Zen settings and the two site search settings (Zen does not have Little Zen or site search yet) | `browser.urlbar.suggest.topsites`, `zen.urlbar.single-toolbar-show-zoom-button` |
+| 1.24.3b | All except the two Little Zen settings and the two site search settings | `browser.urlbar.suggest.topsites` (Zen locks it on until 1.25.1b) |
+| 1.25b | All except the two site search settings (Zen does not have site search yet) | `browser.urlbar.suggest.topsites` (Zen locks it on until 1.25.1b) |
+| 1.25.1b, 1.26b | All except the two site search settings (Zen does not have site search yet) | None |
+| 1.27b | All | None |
 
 A version between two rows works at least as well as the row above it: Zen and Firefox only added
 these buttons and preferences over time, never removed them. A locked preference keeps the value you
@@ -94,10 +97,24 @@ installed on with 1.25b kept the mod when opened in 1.26b, and `update.sh`, `con
 page window, and every one that can apply in its URL-bar-only window there too (that bar never rests,
 and Zen hides the container label while it is open), including the two Little Zen settings.
 
+On 1.27b (Firefox 162.0.1), the built files were compared with 1.26b: Zen's mod system did not change,
+and every element the mod styles is still there. Zen's new site search (type a site such as `yt` and
+press Tab) gives the URL bar the site's colour as its accent colour, which turned the whole panel and
+the selected result of the mod's default look red, where Zen itself only colours its search label. The
+mod now keeps the theme's accent there, and a new setting lets it follow the site's colour instead;
+both were checked on the running Zen, in the main window and in Little Zen, also with the theme's
+accent changing while the bar is open. A second new setting hides Zen's site search hint; Tab still
+starts the search with it hidden (checked). `install.sh` was run on a fresh profile and the mod was applied
+as soon as Zen started; the stylesheet the scripts write matched Zen's own except for the time stamp.
+Every look setting was set and checked in the real URL bar, in Little Zen's two windows and over a
+split-view pane's toolbar, and the blur on screen. Each behaviour preference's type and default were
+read from the running Zen (all unchanged). A profile the mod was installed on with 1.26b kept the mod
+when opened in 1.27b, and `update.sh`, `configure.sh` and `uninstall.sh` were run against it.
+
 </details>
 
 > [!CAUTION]
-> Zen versions newer than 1.26b were not available to test. Zen changes its URL bar now and then,
+> Zen versions newer than 1.27b were not available to test. Zen changes its URL bar now and then,
 > so a future version may need an update of this mod.
 
 ## Tools used by the scripts

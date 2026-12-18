@@ -46,3 +46,7 @@
   white or black box under the open URL bar. While the mod's blur is set, that box is hidden, as it
   was before 1.26b when it was part of the blur the mod replaces; with Zen's own blur it stays and
   takes the panel's corner radius.
+- **The accent colour stays your theme's during a site search** (Zen 1.27b): Zen gives the URL bar
+  the searched site's colour as its accent colour, only to colour its search label. The panel and
+  the selected result keep the theme's accent, unless you turn on the setting that lets them follow
+  the site's colour.

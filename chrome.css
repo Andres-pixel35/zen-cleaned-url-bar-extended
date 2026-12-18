@@ -13,6 +13,22 @@
 
 @-moz-document url-prefix("chrome:") {
 
+  /* The accent colour for the "Zen accent colour" settings. Zen 1.27b+ gives the
+     URL bar the searched site's colour as --zen-primary-color during a site
+     search (type "yt", press Tab), only to colour its search label. Read here on
+     :root, where Zen sets the theme's accent, the URL bar inherits the theme's
+     colour instead, so the panel and the selected row keep it. */
+  :root {
+    --cleanedurlbarext-accent: var(--zen-primary-color) !important;
+  }
+
+  /* Read on #urlbar instead, it is the site's colour during a site search. */
+  @media -moz-pref("mod.cleanedurlbarext.panel.sitecolor") {
+    #urlbar {
+      --cleanedurlbarext-accent: var(--zen-primary-color) !important;
+    }
+  }
+
   /* ===== Panel: the URL bar while it is open (expanded in place or floating) ===== */
 
   /* Firefox 150+ (Zen 1.19.9b+) removed the stacking context from #browser, so
@@ -50,7 +66,7 @@
   @media -moz-pref("mod.cleanedurlbarext.panel.background", "accent") {
     #urlbar[breakout-extend] .urlbar-background {
       background-color: color-mix(in srgb,
-          var(--zen-primary-color),
+          var(--cleanedurlbarext-accent),
           transparent var(--mod-cleanedurlbarext-panel-transparency, 0%)) !important;
     }
   }
@@ -203,11 +219,12 @@
 
   /* ===== Selected result ===== */
 
-  /* Same mix Zen uses for its search-mode badge, so it follows the accent colour. */
+  /* Same mix Zen uses for #urlbar-label-box (and for its search-mode badge up to
+     1.26b), so it follows the accent colour. */
   @media -moz-pref("mod.cleanedurlbarext.selected.background", "accent") {
     .urlbarView-row[selected] {
       background-color: color-mix(in srgb,
-          color-mix(in srgb, var(--zen-primary-color) 50%, light-dark(rgba(0, 0, 0, 0.5), rgba(255, 255, 255, 0.2)) 50%),
+          color-mix(in srgb, var(--cleanedurlbarext-accent) 50%, light-dark(rgba(0, 0, 0, 0.5), rgba(255, 255, 255, 0.2)) 50%),
           transparent var(--mod-cleanedurlbarext-selected-transparency, 0%)) !important;
     }
   }
@@ -352,6 +369,15 @@
 
   @media -moz-pref("mod.cleanedurlbarext.icons.hidecopyurl") {
     #zen-copy-url-button {
+      display: none !important;
+    }
+  }
+
+  /* Zen 1.27b+ shows "Search <site>" and the key to press at the end of the open
+     URL bar when what you type names a site it can search (site search). Only
+     the hint goes: Tab still starts the search. */
+  @media -moz-pref("mod.cleanedurlbarext.icons.hidesitesearchhint") {
+    #zen-site-search-hint {
       display: none !important;
     }
   }
